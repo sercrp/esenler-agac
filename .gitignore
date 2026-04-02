@@ -1,0 +1,13 @@
+node_modules/
+webapp/dist/
+webapp/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+tiles/
+canopy_height_turkey/
+*.xlsx
+*.psd
+*.jpg
+*.png
+*.ipynb

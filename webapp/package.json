@@ -1,0 +1,24 @@
+{
+  "name": "esenler-agac",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://sercrp.github.io/esenler-agac",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && gh-pages -d dist -r https://github.com/sercrp/esenler-agac.git -b gh-pages"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "gh-pages": "^6.3.0",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-leaflet": "^5.0.0"
+  }
+}
